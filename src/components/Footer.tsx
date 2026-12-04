@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
                             <li><Link to="/disclaimer" className="hover:text-white transition-colors">Disclaimer</Link></li>
                             <li><Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
                             <li><a href="#" className="hover:text-white transition-colors">Regulatory Disclosure</a></li>
-                            <li><a href="#" className="hover:text-white transition-colors">Complaint Table</a></li>
+                            <li><a href="https://workdrive.zohoexternal.in/file/30yr72bb3bfbffc3446fcb1c4c721a31898ed" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Complaint Table</a></li>
                             <li><a href="/pdf/ICFIA.pdf" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Investor Charter</a></li>
                             <li><a href="#" className="hover:text-white transition-colors">FAQs</a></li>
                         </ul>
